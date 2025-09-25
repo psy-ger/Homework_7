@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <product>
+        <name>Молоко</name>
+        <price>25</price>
+        <quantity>50</quantity>
+    </product>
+    <product>
+        <name>Хліб</name>
+        <price>10</price>
+        <quantity>100</quantity>
+    </product>
+    <product>
+        <name>Яйця</name>
+        <price>35</price>
+        <quantity>200</quantity>
+    </product>
+    <product>
+        <name>Масло</name>
+        <price>45</price>
+        <quantity>30</quantity>
+    </product>
+    <product>
+        <name>Сир</name>
+        <price>120</price>
+        <quantity>15</quantity>
+    </product>
+</products>

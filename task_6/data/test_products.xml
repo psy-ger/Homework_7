@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <product>
+        <id>1</id>
+        <name>Ноутбук ASUS</name>
+        <price>25000</price>
+        <category>Электроника</category>
+        <available>true</available>
+    </product>
+    <product>
+        <id>2</id>
+        <name>Мышь Logitech</name>
+        <price>800</price>
+        <category>Аксессуары</category>
+        <available>true</available>
+    </product>
+    <product>
+        <id>3</id>
+        <name>Клавиатура Razer</name>
+        <price>3500</price>
+        <category>Аксессуары</category>
+        <available>false</available>
+    </product>
+    <product>
+        <id>4</id>
+        <name>Монитор Samsung</name>
+        <price>15000</price>
+        <category>Электроника</category>
+        <available>true</available>
+    </product>
+</products>
